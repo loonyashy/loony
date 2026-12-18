@@ -1,0 +1,928 @@
+body{
+    margin: 0;
+    overflow-x: hidden;
+    width: 100%;
+}
+header{
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 999999;
+    background-color: black;
+    display: flex;
+
+    
+}
+.div1{
+    display: flex;
+    width: 20%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.logooo{
+    color: rgb(231, 0, 0);
+    text-shadow: 1px 1px 10px rgb(255, 0, 0);
+    font-size: 35px;
+    text-align: center;
+    text-decoration: overline rgb(207, 1, 1);
+    transition: all 0.2s linear;
+}
+.logooo:hover{
+    letter-spacing: 3px;
+    transform: scale(1.02);
+    text-shadow: 0px 0px 40px rgb(197, 23, 0);
+    transition: all 0.2s linear;
+}
+.div2{
+    display: flex;
+    width: 60%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-evenly;
+    
+
+}
+.knopka1{
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+    font-family: "шрифт1";
+    transition: all 0.3s linear;
+
+}
+.knopka1:hover{
+    letter-spacing: 3px;
+    text-shadow: 0px 0px 25px red;
+    text-decoration: underline 1.5px;
+    transform: scale(1.07);
+    transition: all 0.2s linear;
+}
+@font-face {
+        font-family: "шрифт1";
+        src: url(./shrifti/Zdravaya-Misl.otf);
+    }
+.div3{
+    display: flex;
+    width: 20%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-evenly;
+    
+    
+}
+.knopkaL{
+    font-size: 30px;
+    border: 1px solid red;
+    text-decoration: none;
+    color: red;
+    box-shadow: 0px 0px 10px 0px red;
+    padding: 3px;
+    transition: all 0.2s linear;
+    border-radius: 5px;
+    
+    
+}
+.knopkaL:hover{
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px 8px red;
+    background-color: white;
+    transition: all 0.2s linear;
+}
+.knopkaLHIDE{
+    display: none;
+    font-size: 25px;
+    border: 1px solid red;
+    text-decoration: none;
+    color: red;
+    box-shadow: 0px 0px 15px 0px red;
+    padding: 3px;
+    border-radius: 5px;
+    
+    
+}
+.trailer{
+    display: none;
+    width: 15px;
+    height: 15px;
+    
+    
+}
+.sec1{
+    scroll-margin-top: 190px;
+    width: 100%;
+    display: flex;
+    height: 840px;
+    background-image: url(./photo/stranger-things-3840x2160-23262.jpg);
+    background-size: cover;
+    margin-top: 100px;
+    position: relative;
+    box-shadow: inset 0px -20px 40px black;
+    z-index: 1;
+
+}  
+.kubik{
+    position: absolute;
+    z-index: 100000;
+    top: 12%;
+    left: 9.5%;
+    width: 90px;
+    height: 90px;
+    transition: all 1s ease;
+}
+.kubik:hover{
+    transform:translateY(-60px) rotate(720deg) scale(1.2);
+    transition: all 1s ease;
+}
+.ryka{
+    position: absolute;
+    z-index: 100000;
+    top: 44%;
+    left: 34%;
+    width: 90px;
+    height: 90px;
+    opacity: 0.1;
+    animation: ryka 4s ease 2s infinite;
+}
+@keyframes ryka{
+    0% {transform:scale(1) rotate(-10deg); opacity: 0.1;}
+    20% {transform:scale(1.2) rotate(-10deg); opacity: 1;}
+    30% {transform:scale(1.2) rotate(-10deg); opacity: 1;}
+    100% {transform:scale(1) rotate(-10deg); opacity: 0.1;}
+}
+.divE1{
+    width: 50%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.back{
+    position: absolute;
+    z-index: -1;
+    top: 10%;
+    left: 9%;
+    width: 33%;
+    height: 62%;
+    background-image: url(./photo/image-Photoroom\ \(13\).png);
+    background-size: cover;
+}
+.logo2{
+    color: rgb(231, 0, 0);
+    text-shadow: 1px 1px 10px rgb(255, 0, 0);
+    font-size: 65px;
+    text-align: center;
+    margin: 0;
+    text-decoration: overline rgb(207, 1, 1);
+    
+}
+.O{
+    color: rgb(133, 17, 17);
+    font-size: 1.5vw;
+    text-shadow: 0px 0px 5px red;
+    text-align: center;
+}
+.O2{
+    color: rgb(133, 17, 17);
+    font-size: 1.2vw;
+    text-shadow: 0px 0px 5px red;
+    text-align: center;
+}
+
+.divE2{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.oclock{
+    position: relative;
+    width: 40%;
+    height: auto;
+    animation: oclock 60s linear infinite;
+}
+@keyframes oclock{
+    0% {transform: rotate(0deg)}
+    100% {transform: rotate(360deg)}
+}
+
+.razriv{
+    width: 100%;
+    height: 150px;
+    position: absolute;
+    top: -50;
+}
+.sec2{
+    scroll-margin-top: 190px;
+    box-shadow: inset 0px 50px 40px black,
+                inset 0px -40px 40px black;
+    width: 100%;
+    height: 690px;
+    background-image: url(./photo/fonSEC2c.jpg);
+    background-size: cover;
+    position: relative;
+    display: flex;
+    z-index: 2;
+    
+    
+}
+.div1SEC2{
+    width: 33%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.sec2p1{
+    color: rgb(202, 149, 70);
+    font-size: 2vw;
+    text-shadow: 0px 0px 5px rgb(105, 6, 6);
+    padding-top: 5%;
+animation: persi 10s linear infinite;
+}
+@keyframes persi{
+    0% {transform: translateY(0px)}
+    50% {transform: translateY(30px)}
+    100% {transform: translateY(0px)}
+}
+.sec2p2{
+    color: burlywood;
+    font-size: 1.2vw;
+    text-shadow: 0px 0px 5px rgb(105, 6, 6);
+    padding-left: 15%;
+    padding-bottom: 10%;
+}
+.div2SEC2{
+    width: 33%;
+    height: 100%;
+}
+.SEC2img3{
+    position: relative;
+    z-index: 10;
+    width: 650px;
+    height: auto;
+    transform: rotate(10deg);
+}
+.demogorg{
+    position: relative;
+    z-index: 100;
+    width: 720px;
+    height: auto;
+}
+.warning{
+    position: absolute;
+    right: 170px;
+    bottom: 300px;
+    z-index: 101;
+    width: 300px;
+    height: auto;
+    opacity: 0;
+    transition: all 1s ease;
+}
+.demogorg:hover + .warning{
+    opacity: 1;
+    transition: all 1s ease;
+    animation: war 5s linear infinite;
+}
+@keyframes war{
+    0% {box-shadow: 0px 0px 5px 2px red;}
+    5% {box-shadow: 0px 0px 30px 10px red;}
+    20% {box-shadow: 0px 0px 5px 2px red;}
+    35% {box-shadow: 0px 0px 30px 10px red;}
+    50% {box-shadow: 0px 0px 5px 2px red;}
+    65% {box-shadow: 0px 0px 30px 10px red;}
+    80% {box-shadow: 0px 0px 5px 2px red;}
+    100% {box-shadow: 0px 0px 5px 2px red;}
+}
+.div3SEC2{
+    width: 33%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+}
+.sec3{
+    box-shadow: inset 0px 90px 80px black, inset 0px -70px 50px black;
+    width: 100%;
+    padding-bottom: 450px;
+    background-image: url(./photo/fonON.png);
+    background-size: cover;
+    position: relative;
+    z-index: 1;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 100px 100px 500px 500px;
+    grid-template-areas:
+    "box01 box01 box01" 
+    "box01 box01 box01" 
+    "box1 box2 box3" 
+    "box4 box5 box6";
+    gap: 30px;
+    justify-content: center;
+    align-content: start;
+    width: 100%;
+    height: 100%;
+}
+.box01{
+    grid-area: box01;
+    color: rgb(163, 98, 0);
+    font-size: 3vw;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    text-shadow: 2px 2px 10px rgb(0, 0, 0);
+animation: persi 10s linear infinite;
+}
+.box01:hover{
+    color: red;
+    text-shadow: 0px 0px 25px rgb(0, 0, 0);
+}
+@keyframes persi{
+    0% {transform: translateY(0px)}
+    50% {transform: translateY(30px)}
+    100% {transform: translateY(0px)}
+}
+.box1{
+    grid-area: box1;
+    position: relative;
+}
+.box2{
+    grid-area: box2;
+    position: relative;
+}
+.box3{
+    grid-area: box3;
+    position: relative;
+}
+.box4{
+    grid-area: box4;
+    position: relative;
+}
+.box5{
+    grid-area: box5;
+    position: relative;
+}
+.box6{
+    grid-area: box6;
+    position: relative;
+}
+.pers1{
+    width: 100%;
+    height: 100%;
+}
+.pers1P1{
+    position: absolute;
+    top: 60px;
+    right: 120px;
+    font-size: 35px;
+}
+.pers1P2{
+    position: absolute;
+    top: 60px;
+    right: 150px;
+    font-size: 35px;
+}
+.pers1PP1{
+    width: 200px;
+    position: absolute;
+    top: 130px;
+    right: 110px;
+    font-size: 20px;
+    opacity: 0;
+    transition: all 1s ease;
+}
+.box1:hover .pers1PP1{
+    opacity: 1;
+    transition: all 1s ease;
+}
+.pers1PP2{
+    width: 200px;
+    position: absolute;
+    top: 150px;
+    right: 110px;
+    font-size: 20px;
+    opacity: 0;
+    transition: all 1s ease;
+}
+.box2:hover .pers1PP2{
+    opacity: 1;
+    transition: all 1s ease;
+}
+.pers1PP3{
+    width: 200px;
+    position: absolute;
+    top: 150px;
+    right: 110px;
+    font-size: 20px;
+    opacity: 0;
+    transition: all 1s ease;
+}
+.box3:hover .pers1PP3{
+    opacity: 1;
+    transition: all 1s ease;
+}
+.pers1PP4{
+    width: 200px;
+    position: absolute;
+    top: 180px;
+    right: 110px;
+    font-size: 20px;
+    opacity: 0;
+    transition: all 1s ease;
+}
+.box4:hover .pers1PP4{
+    opacity: 1;
+    transition: all 1s ease;
+}
+.pers1PP5{
+    width: 200px;
+    position: absolute;
+    top: 180px;
+    right: 120px;
+    font-size: 20px;
+    opacity: 0;
+    transition: all 1s ease;
+}
+.box5:hover .pers1PP5{
+    opacity: 1;
+    transition: all 1s ease;
+}
+.pers1PP6{
+    width: 200px;
+    position: absolute;
+    top: 180px;
+    right: 110px;
+    font-size: 20px;
+    opacity: 0;
+    transition: all 1s ease;
+}
+.box6:hover .pers1PP6{
+    opacity: 1;
+    transition: all 1s ease;
+}
+.sec4{
+    scroll-margin-top: 90px;
+    box-shadow: inset 0px 50px 40px black,
+                inset 0px -40px 40px black;
+    width: 100%;
+    height: 850px;
+    background-image: url(./photo/fonON2.jpg);
+    background-size: cover;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    
+    
+}
+.rightP{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 70px;
+}
+.leftP{
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.telek{
+    position: absolute;
+    width: 900px;
+    height: auto;
+    pointer-events: none;
+}
+.kaseta{
+    transform: rotate(-30deg);
+    width: 400px;
+    height: auto;
+    transition: all 1s linear;
+}
+.kaseta:hover{
+    transform: rotate(-30deg) translateY(-50px);
+    transition: all 1s linear;
+}
+.kaseta2{
+    position: absolute;
+    top: 450px;
+    width: 300px;
+    height: auto;
+    transition: all 1s linear;
+}
+.kaseta2:hover{
+    transform: translateY(30px);
+    transition: all 1s linear;
+}
+.plastinka{
+    position: absolute;
+    top: 120px;
+    left: 140px;
+    width: 450px;
+    height: auto;
+    
+    transition: all 30s linear;
+}
+.plastinka:hover{
+    transform: rotate(360deg);
+    transition: all 30s linear;
+}
+.video{
+    margin-top: -35px;
+    margin-left: 16px;
+    width: 770px;
+    height: auto;
+    border: 2px solid rgb(92, 8, 8);
+    box-shadow: 0px 0px 30px rgb(177, 6, 6);
+    border-radius: 10px;
+}
+.sec5{
+    box-shadow: inset 0px 70px 40px black,
+                inset 0px -40px 40px black;
+    width: 100%;
+    background-image: url(./photo/i.webp);
+    background-size: cover;
+    position: relative;
+    display: flex;
+    z-index: 1;
+    
+    
+}
+.grid2{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 320px);
+    grid-template-areas:
+    "boxd1 boxd1 boxd2 boxd3" 
+    "boxd1 boxd1 boxd2 boxd4" 
+    "boxd5 boxd6 boxd7 boxd7" 
+    "boxd5 boxd8 boxd8 boxd9";
+    gap: 20px;
+    justify-content: center;
+    align-content: start;
+    width: 100%;
+    height: 100%;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 200px;
+    padding-bottom: 130px;
+}
+.gal{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    transition: all 0.5s linear;
+}
+.gal:hover{
+    transform: scale(1.04);
+    transition: all 0.3s linear;
+}
+.boxd1{
+    grid-area: boxd1;
+}
+.boxd2{
+    grid-area: boxd2;
+}
+.boxd3{
+    grid-area: boxd3;
+}
+.boxd4{
+    grid-area: boxd4;
+}
+.boxd5{
+    grid-area: boxd5;
+}
+.boxd6{
+    grid-area: boxd6;
+}
+.boxd7{
+    grid-area: boxd7;
+}
+.boxd8{
+    grid-area: boxd8;
+}
+.boxd9{
+    grid-area: boxd9;
+}
+.sec41{
+    box-shadow: inset 0px 40px 40px black,
+                inset 0px -40px 40px #BCA983;
+    width: 100%;
+    height: 850px;
+    background-image: url(./photo/oboi.png);
+    background-size: cover;
+    position: relative;
+    display: flex;
+    z-index: 1;
+    
+    
+}
+.grid3{
+    display: grid;
+    grid-template-columns: repeat(9, 80px);
+    grid-template-rows: repeat(6, 80px);
+    grid-template-areas:
+    "boxw1 boxw2 boxw3 boxw4 boxw5 boxw6 boxw7 boxw8 boxw8" 
+    "boxw9 boxw10 boxw11 boxw12 boxw13 boxw14 boxw15 boxw16 boxw16" 
+    "boxw18 boxw19 boxw20 boxw21 boxw22 boxw23 boxw24 boxw25 boxw26" 
+    "boxw27 boxw28 boxw29 boxw30 boxw31 boxw32 boxw33 boxw34 boxw35"
+    "boxw36 boxw37 boxw38 boxw39 boxw40 boxw41 boxw42 boxw43 boxw44"
+    "boxw45 boxw46 boxw47 boxw48 boxw49 boxw50 boxw51 boxw52 boxw17";
+    gap: 20px;
+    justify-content: center;
+    align-content: center;
+    width: 100%;
+    height: 100%;
+    font-size: 50px;
+    text-align: center;
+}
+.grid3 div:empty{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    justify-self: center;
+    align-self: center;
+    opacity: 0.1;
+    transition: 0.3s;
+}
+.boxw1  { grid-area: boxw1; }
+.boxw2  { grid-area: boxw2; }
+.boxw3  { grid-area: boxw3; }
+.boxw4  { grid-area: boxw4; }
+.boxw5  { grid-area: boxw5; }
+.boxw6  { grid-area: boxw6; }
+.boxw7  { grid-area: boxw7; }
+.boxw8  { grid-area: boxw8; }
+.boxw9  { grid-area: boxw9; }
+.boxw10 { grid-area: boxw10; }
+.boxw11 { grid-area: boxw11; }
+.boxw12 { grid-area: boxw12; }
+.boxw13 { grid-area: boxw13; }
+.boxw14 { grid-area: boxw14; }
+.boxw15 { grid-area: boxw15; }
+.boxw16 { grid-area: boxw16; }
+.boxw17 { grid-area: boxw17; }
+.boxw18 { grid-area: boxw18; }
+.boxw19 { grid-area: boxw19; }
+.boxw20 { grid-area: boxw20; }
+.boxw21 { grid-area: boxw21; }
+.boxw22 { grid-area: boxw22; }
+.boxw23 { grid-area: boxw23; }
+.boxw24 { grid-area: boxw24; }
+.boxw25 { grid-area: boxw25; }
+.boxw26 { grid-area: boxw26; }
+.boxw27 { grid-area: boxw27; }
+.boxw28 { grid-area: boxw28; }
+.boxw29 { grid-area: boxw29; }
+.boxw30 { grid-area: boxw30; }
+.boxw31 { grid-area: boxw31; }
+.boxw32 { grid-area: boxw32; }
+.boxw33 { grid-area: boxw33; }
+.boxw34 { grid-area: boxw34; }
+.boxw35 { grid-area: boxw35; }
+.boxw36 { grid-area: boxw36; }
+.boxw37 { grid-area: boxw37; }
+.boxw38 { grid-area: boxw38; }
+.boxw39 { grid-area: boxw39; }
+.boxw40 { grid-area: boxw40; }
+.boxw41 { grid-area: boxw41; }
+.boxw42 { grid-area: boxw42; }
+.boxw43 { grid-area: boxw43; }
+.boxw44 { grid-area: boxw44; }
+.boxw45 { grid-area: boxw45; }
+.boxw46 { grid-area: boxw46; }
+.boxw47 { grid-area: boxw47; }
+.boxw48 { grid-area: boxw48; }
+.boxw49 { grid-area: boxw49; }
+.boxw50 { grid-area: boxw50; }
+.boxw51 { grid-area: boxw51; }
+.boxw52 { grid-area: boxw52; }
+
+.boxw1, .boxw5, .boxw18, .boxw22, .boxw26, .boxw36, .boxw40, .boxw44 {
+  background-color: #ff2a2a;
+  color: #ff2a2a;
+}
+
+.boxw2, .boxw6, .boxw19, .boxw23, .boxw37, .boxw41 {
+  background-color: #ffdd33;
+  color: #ffdd33;
+}
+
+.boxw3, .boxw7, .boxw20, .boxw24, .boxw38, .boxw42 {
+  background-color: #00d2ff;
+  color: #00d2ff;
+}
+
+.boxw4, .boxw8, .boxw21, .boxw25, .boxw39, .boxw43 {
+  background-color: #39ff14;
+  color: #39ff14;
+}
+
+@keyframes svet {
+  0%, 6% { opacity: 0.1; box-shadow: none; }
+  3%     { opacity: 1; box-shadow: 0 0 25px 10px currentColor; }
+}
+
+@keyframes svet-R {
+  0%, 21%, 28%, 50%, 56%, 100% { opacity: 0.1; box-shadow: none; }
+  25%, 53%                     { opacity: 1; box-shadow: 0 0 25px 10px currentColor; }
+}
+
+.boxw37 { animation: svet 18s infinite 2s, svet 18s infinite 17s; }
+.boxw38 { animation: svet 18s infinite 3s, svet 18s infinite 12s; }
+.boxw36 { animation: svet-R 18s infinite; }
+.boxw1  { animation: svet 18s infinite 5s; }
+.boxw23 { animation: svet 18s infinite 6s, svet 18s infinite 15s; }
+.boxw7  { animation: svet 18s infinite 7s, svet 18s infinite 16s; }
+.boxw5  { animation: svet 18s infinite 8s; }
+.boxw8  { animation: svet 18s infinite 13s; }
+.boxw18 { animation: svet 18s infinite 14s; }
+
+footer{
+    box-shadow: inset 0px 0px 140px #BCA983;
+    background-color: #BCA983;
+    height: 120px;
+}
+.foot{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 30px;
+    color: rgb(134, 15, 15);
+}
+.iconF{
+    width: 45px;
+    height: 45px;
+}
+.logo{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+@media(max-width:500px){
+    header{height: 50px; padding: 0 10px; justify-content: space-between;}
+    .div1{width: 20%; justify-content: start;}
+    .logooo{font-size: 3vw; width: auto; }
+    .logooo:hover{letter-spacing: 1px;}
+    .div2{width: 65%; justify-content: space-between;}
+    .knopka1{font-size: 3vw;}
+    .knopka1:hover{letter-spacing: 2px; transform: scale(1.03);}
+    .div3{width: 15%; justify-content: center;}
+    .knopkaL{display: none;}
+    .knopkaLHIDE{display: flex; width: 15px; height: 15px;}
+    .trailer{display: flex; width: 100%; height: 100%;}
+    .sec1{margin-top: 50px; height: auto; flex-direction: column;}
+    .back{display: flex; width: 80%; height: 45%; left: 11%; top: 10px;}
+    .divE1{width: 100%; height: auto; margin-top: 30px;}
+    .divE2{width: 100%; height: auto;}
+    .O{font-size: 15px;}
+    .logo2{font-size: 42px; backdrop-filter: blur(20);}
+    .O2{font-size: 14px;}
+    .oclock{width: 45%; margin-top: 28px;}
+    
+    
+    .sec2 {
+        scroll-margin-top: 50px;
+        flex-direction: column;
+        height: auto;
+        }
+
+    .div1SEC2, .div2SEC2, .div3SEC2 {
+        width: 100%;
+        height: auto;
+        align-items: center;}
+
+    .sec2p1 {
+        font-size: 26px;
+        text-align: center;}
+
+    .sec2p2 {
+        font-size: 15px;
+        padding: 0;
+        text-align: center;
+        padding: 0px 20px;}
+    .SEC2img3 {
+        display: none;}
+
+    .demogorg {
+        width: 85%;
+        margin-top: 8px;}
+    .sec3 {
+        scroll-margin-top: 50px;
+        height: auto;
+    padding-bottom: 50px;}
+    .grid {
+        height: auto;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+        "box01"
+        "box1"
+        "box2"
+        "box3"
+        "box4"
+        "box5"
+        "box6";
+        gap: 20px;}
+
+    .box01 {
+        font-size: 32px;
+        padding-top: 30px;}
+    .pers1P1 {
+        font-size: 22px;
+        top: 10%;
+        right: 16%;}
+    .pers1P2{
+        font-size: 22px;
+        top: 10%;
+        right: 20%;}
+    .pers1PP1, .pers1PP2, .pers1PP3{
+        font-size: 12px;
+        top: 25%;
+        right: 15%;
+        width: 35%;
+        opacity: 1;}
+    .pers1PP4, .pers1PP5, .pers1PP6   {
+        font-size: 12px;
+        top: 35%;
+        right: 15%;
+        width: 35%;
+        opacity: 1;}
+
+    .sec4 {
+        flex-direction: column;
+        height: auto;
+    }
+    .rightP, .telek {
+        display: none;
+    }
+    .leftP {
+        scroll-margin-top: 180px;
+        width: 100%;
+        height: auto;
+        justify-content: center;
+    }
+    .video {
+        margin: 30px; 
+        width: 90%;
+        height: auto;
+        box-shadow: 0px 0px 20px 1px rgb(97, 10, 10);
+    }
+    .sec5{
+        background-image: url(./photo/fonSEC2c.jpg); padding: 10px 0px; 
+        scroll-margin-top: 155px;
+    }
+    .grid2{
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas:
+    "boxd1 boxd1 boxd2 boxd3" 
+    "boxd1 boxd1 boxd2 boxd4" 
+    "boxd5 boxd6 boxd7 boxd7" 
+    "boxd5 boxd8 boxd8 boxd9";
+    gap: 5px;
+    padding: 70px 20px;}
+.sec41{height: auto; padding: 60px 0px;}
+.grid3{
+    grid-template-columns: repeat(9, 30px);
+    grid-template-rows: repeat(6, 30px);
+    gap: 5px;
+    font-size: 20px;
+}   
+.grid3 div:empty{
+    width: 15px;
+    height: 15px;
+}
+footer{height: auto; padding: 5px 0px; box-shadow: inset 0px 0px 5px #BCA983;}
+.foot{font-size: 16px; gap: 10px;height: auto;}
+.iconF{width: 25px; height: 25px;}
+
+.warning{display: none;}
+.ryka{display: none;}
+.kubik{display: none;}
+.plastinka{display: none;}
+.kaseta{display: none;}
+.kaseta2{display: none;}
+}
